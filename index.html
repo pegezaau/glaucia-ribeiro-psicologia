@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Glaucia Ribeiro | Psicoterapia Particular em Goiânia/GO</title>
+<meta name="description" content="Psicoterapia individual presencial e particular no Jardim Europa, em Goiânia/GO. Dra. Glaucia Ribeiro, psicóloga, CRP 09/2064. Agende a primeira conversa pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Public+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#1E2A33; --deep2:#141F27; --slate:#47606E; --slate-soft:#8FA6B1;
+  --sand:#C9A87C; --sand-soft:#E4D5B8; --ivory:#FAF7F1; --cream:#F2EBDD; --paper:#FFFDF8;
+  --ink:#26313A; --muted:#5E6E77; --line:rgba(30,42,51,.13); --wa:#1FA855;
+  --serif:'Spectral',Georgia,'Times New Roman',serif;
+  --sans:'Public Sans',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.6;font-weight:300;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.72rem;letter-spacing:.32em;font-weight:600;text-transform:uppercase;color:var(--sand)}
+.eyebrow.dark{color:var(--slate)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--sand)}
+section{padding:96px 0}
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:14px 0 16px;color:var(--deep)}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#fff;font-weight:600;font-size:1rem;padding:16px 30px;border-radius:60px;transition:.25s;box-shadow:0 12px 28px rgba(31,168,85,.28);border:none;cursor:pointer;font-family:var(--sans)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(31,168,85,.34)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.ghost{background:transparent;color:var(--ivory);border:1px solid rgba(250,247,241,.4);box-shadow:none}
+.btn.ghost:hover{border-color:var(--sand);color:var(--sand)}
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(250,247,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:.3s}
+header.scrolled{box-shadow:0 8px 30px rgba(20,31,39,.10)}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.brand{display:flex;align-items:center;gap:13px}
+.brand .mono{width:44px;height:44px;border-radius:50%;background:var(--deep);color:var(--sand-soft);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.05rem;letter-spacing:.04em;flex:none}
+.brand .bname{font-family:var(--serif);font-size:1.13rem;color:var(--deep);line-height:1.15}
+.brand .bsub{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600}
+nav.main{display:flex;gap:30px}
+nav.main a{font-size:.9rem;font-weight:500;color:var(--ink);position:relative;padding:4px 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--sand);transition:.25s}
+nav.main a:hover::after{width:100%}
+.header-cta{display:inline-flex;align-items:center;gap:8px;background:var(--deep);color:var(--ivory);font-weight:600;font-size:.88rem;padding:11px 20px;border-radius:50px;transition:.25s}
+.header-cta:hover{background:var(--slate)}
+.header-cta svg{width:17px;height:17px}
+.burger{display:none;background:none;border:none;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center}
+.burger svg{width:26px;height:26px;stroke:var(--deep)}
+.mobile-menu{display:none;background:var(--ivory);border-bottom:1px solid var(--line);padding:10px 24px 20px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 0;font-weight:500;border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:none}
+/* Hero */
+.hero{background:radial-gradient(1100px 550px at 85% -10%,rgba(201,168,124,.20),transparent 60%),linear-gradient(160deg,var(--deep) 0%,var(--deep2) 100%);color:var(--ivory);padding:158px 0 96px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,4.6vw,3.6rem);margin:20px 0 20px;color:var(--ivory)}
+.hero .sub{font-weight:600;font-size:1.14rem;color:var(--sand-soft);margin-bottom:14px}
+.hero .lead{color:rgba(250,247,241,.78);font-size:1.03rem;max-width:520px;margin-bottom:32px}
+.micro{font-size:.83rem;color:rgba(250,247,241,.62);margin-top:14px;max-width:440px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(250,247,241,.25);border-radius:50px;padding:8px 16px;font-size:.82rem;font-weight:500;color:var(--ivory)}
+.pill svg{width:15px;height:15px;stroke:var(--sand)}
+.pill b{color:var(--sand);font-weight:700}
+.hero-panel{position:relative;justify-self:end;width:min(430px,100%)}
+.arch-panel{background:linear-gradient(170deg,rgba(201,168,124,.16),rgba(250,247,241,.04));border:1px solid rgba(201,168,124,.45);border-radius:230px 230px 26px 26px;padding:52px 38px 40px;text-align:center;position:relative}
+.arch-panel .mono-big{font-family:var(--serif);font-size:3.4rem;color:var(--sand);line-height:1}
+.arch-panel .pname{font-family:var(--serif);font-size:1.55rem;margin-top:16px;color:var(--ivory)}
+.arch-panel .prole{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--slate-soft);font-weight:600;margin-top:6px}
+.arch-panel .divider{width:54px;height:1px;background:var(--sand);margin:24px auto;opacity:.7}
+.arch-panel ul{list-style:none;text-align:left;display:grid;gap:13px;margin:0 auto;max-width:280px}
+.arch-panel ul li{display:flex;gap:11px;align-items:center;font-size:.95rem;color:rgba(250,247,241,.88)}
+.arch-panel ul li svg{width:17px;height:17px;stroke:var(--sand);flex:none}
+.arch-panel .pfoot{margin-top:26px;font-size:.83rem;color:rgba(250,247,241,.6)}
+.chip{position:absolute;background:var(--paper);color:var(--deep);border-radius:16px;box-shadow:0 18px 40px rgba(10,18,24,.35);padding:13px 18px;display:flex;align-items:center;gap:11px;font-size:.85rem;font-weight:600;line-height:1.3}
+.chip small{display:block;font-weight:500;color:var(--muted);font-size:.72rem}
+.chip svg{width:22px;height:22px;stroke:var(--slate);flex:none}
+.chip .big{font-family:var(--serif);font-size:1.3rem;color:var(--slate)}
+.chip-a{top:64px;right:-14px}
+.chip-b{bottom:-22px;left:-24px}
+/* Dor */
+.dor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.dor-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 26px;transition:.25s}
+.dor-card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(20,31,39,.08);border-color:rgba(201,168,124,.55)}
+.dor-card svg{width:30px;height:30px;stroke:var(--slate);margin-bottom:16px}
+.dor-card h3{font-size:1.18rem;color:var(--deep);margin-bottom:9px}
+.dor-card p{font-size:.93rem;color:var(--muted)}
+/* Frentes */
+.frentes{background:var(--cream)}
+.frente-row{display:grid;grid-template-columns:84px 1fr 1.2fr;gap:26px;align-items:baseline;padding:30px 10px;border-bottom:1px solid var(--line)}
+.frente-row:first-of-type{border-top:1px solid var(--line)}
+.frente-row .num{font-family:var(--serif);font-size:1.7rem;color:var(--sand);font-style:italic}
+.frente-row h3{font-size:1.35rem;color:var(--deep)}
+.frente-row p{color:var(--muted);font-size:.98rem}
+/* Prova social */
+.prova{background:linear-gradient(150deg,var(--deep),var(--deep2));color:var(--ivory);padding:74px 0}
+.prova-in{display:flex;align-items:center;gap:44px;flex-wrap:wrap}
+.prova .big-num{font-family:var(--serif);font-size:5.2rem;line-height:1;color:var(--sand)}
+.prova h2{color:var(--ivory);font-size:1.7rem;margin-bottom:8px}
+.prova h2 em{color:var(--sand)}
+.prova p{color:rgba(250,247,241,.72);max-width:560px;font-size:.98rem}
+.prova .stars{display:flex;gap:4px;margin-bottom:12px}
+.prova .stars svg{width:20px;height:20px;fill:var(--sand);stroke:none}
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:70px;align-items:start}
+.sobre-photo{position:relative}
+.arch-photo{border-radius:230px 230px 26px 26px;overflow:hidden;border:1px solid rgba(201,168,124,.5);box-shadow:0 30px 60px rgba(20,31,39,.16)}
+.arch-photo img{width:100%;height:560px;object-fit:cover;object-position:center 22%}
+.sobre-panel{background:var(--deep);color:var(--ivory);border-radius:20px;padding:22px 26px;margin:-46px 22px 0;position:relative;z-index:2;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.sobre-panel .sp-item small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--slate-soft);font-weight:600;margin-bottom:3px}
+.sobre-panel .sp-item span{font-family:var(--serif);font-size:1.02rem}
+.chip-c{top:52px;left:-16px}
+.sobre-txt h2{font-size:clamp(1.9rem,3.4vw,2.6rem);color:var(--deep);margin:14px 0 18px}
+.sobre-txt p{color:var(--muted);margin-bottom:16px;font-size:1rem}
+.sobre-txt p b{color:var(--ink);font-weight:600}
+.office-card{margin-top:26px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.office-card img{width:100%;height:230px;object-fit:cover}
+.office-card figcaption{padding:13px 18px;font-size:.86rem;color:var(--muted);display:flex;align-items:center;gap:9px}
+.office-card figcaption svg{width:16px;height:16px;stroke:var(--slate);flex:none}
+/* Diferenciais */
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.dif-card{padding:28px 24px;border-left:2px solid var(--sand);background:var(--paper);border-radius:0 18px 18px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dif-card svg{width:27px;height:27px;stroke:var(--slate);margin-bottom:14px}
+.dif-card h3{font-size:1.1rem;color:var(--deep);margin-bottom:8px;font-family:var(--serif)}
+.dif-card p{font-size:.92rem;color:var(--muted)}
+/* Passos */
+.passos{background:var(--cream)}
+.passos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.passo{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:34px 28px;position:relative}
+.passo .pnum{font-family:var(--serif);font-style:italic;font-size:2.4rem;color:var(--sand);line-height:1}
+.passo h3{font-size:1.22rem;color:var(--deep);margin:14px 0 9px}
+.passo p{font-size:.95rem;color:var(--muted)}
+/* FAQ */
+.faq-list{max-width:820px}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:first-child{border-top:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;text-align:left;padding:24px 6px;font-family:var(--serif);font-size:1.14rem;color:var(--deep)}
+.faq-q .fx{flex:none;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.3s;font-family:var(--sans);font-size:1.05rem;color:var(--slate)}
+.faq-item.open .fx{transform:rotate(45deg);background:var(--deep);color:var(--ivory)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 6px 24px;color:var(--muted);font-size:.97rem;max-width:700px}
+/* Contato */
+.contato{background:linear-gradient(160deg,var(--deep),var(--deep2));color:var(--ivory)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.contato h2{color:var(--ivory);font-size:clamp(1.9rem,3.4vw,2.6rem);margin:14px 0 16px}
+.contato .c-lead{color:rgba(250,247,241,.75);margin-bottom:34px;max-width:460px}
+.c-info{display:grid;gap:20px}
+.c-info .ci{display:flex;gap:15px;align-items:flex-start}
+.c-info svg{width:23px;height:23px;stroke:var(--sand);flex:none;margin-top:3px}
+.c-info small{display:block;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--slate-soft);font-weight:600;margin-bottom:2px}
+.c-info span{font-size:1rem;color:var(--ivory)}
+form{background:var(--paper);border-radius:24px;padding:36px 32px;color:var(--ink)}
+form h3{font-size:1.3rem;color:var(--deep);margin-bottom:6px}
+form .fsub{font-size:.9rem;color:var(--muted);margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--slate);margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-family:var(--sans);font-size:.97rem;background:var(--ivory);color:var(--ink);outline:none;transition:.2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--sand);box-shadow:0 0 0 3px rgba(201,168,124,.22)}
+.field textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center}
+/* Footer */
+footer{background:var(--deep2);color:rgba(250,247,241,.66);padding:44px 0;text-align:center;font-size:.9rem}
+footer .fname{font-family:var(--serif);color:var(--ivory);font-size:1.15rem;margin-bottom:6px}
+footer .fline{margin-bottom:4px}
+/* Flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 32px rgba(31,168,85,.4);transition:.25s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@media (max-width:1020px){
+  .dor-grid,.dif-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:56px}
+  .hero-panel{justify-self:start}
+  .sobre-grid,.contato-grid{grid-template-columns:1fr;gap:52px}
+  .passos-grid{grid-template-columns:1fr}
+  nav.main{display:none}
+  .burger{display:flex}
+  .header-cta{display:none}
+}
+@media (max-width:560px){
+  section{padding:68px 0}
+  .dor-grid,.dif-grid{grid-template-columns:1fr}
+  .frente-row{grid-template-columns:52px 1fr;gap:14px}
+  .frente-row p{grid-column:2}
+  .chip-a{right:0}
+  .chip-b{left:0}
+  .chip-c{left:0}
+  .arch-photo img{height:440px}
+  form{padding:28px 22px}
+  .prova .big-num{font-size:4rem}
+}
+</style>
+</head>
+<body>
+<header id="header">
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Dra. Glaucia Ribeiro">
+      <span class="mono">GR</span>
+      <span><span class="bname">Dra. Glaucia Ribeiro</span><br><span class="bsub">Psicóloga · CRP 09/2064</span></span>
+    </a>
+    <nav class="main" aria-label="Navegação principal">
+      <a href="#frentes">Frentes</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5562981213200?text=Ol%C3%A1%2C%20Dra.%20Glaucia.%20Quero%20saber%20mais%20sobre%20a%20primeira%20conversa." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+      Agendar
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#frentes">Frentes</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato">Contato</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Psicoterapia particular em Goiânia</span>
+      <h1>Um espaço de <em>escuta</em> para cuidar de <em>você</em></h1>
+      <p class="sub">Atendimento presencial e particular no Jardim Europa, com a primeira conversa agendada pelo WhatsApp.</p>
+      <p class="lead">Se a rotina anda pesada, os pensamentos não param ou você sente que precisa de um tempo para si, a psicoterapia pode ser esse espaço. Aqui, você é recebida com escuta, sigilo e respeito pelo seu momento.</p>
+      <a class="btn" href="https://wa.me/5562981213200?text=Ol%C3%A1%2C%20Dra.%20Glaucia.%20Quero%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+        Agendar pelo WhatsApp
+      </a>
+      <p class="micro">Atendimento direto com a Dra. Glaucia. A primeira conversa serve para você conhecer o espaço e tirar dúvidas, sem compromisso.</p>
+      <div class="pills">
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>CRP 09/2064</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4.3a6.5 6.5 0 0 1 6.5 6.5C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.4"/></svg>Jardim Europa · Goiânia/GO</span>
+        <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Atendimento particular</span>
+        <span class="pill"><b>51</b> avaliações verificadas no Doctoralia</span>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="arch-panel">
+        <div class="mono-big">GR</div>
+        <div class="pname">Dra. Glaucia Ribeiro</div>
+        <div class="prole">Psicóloga · CRP 09/2064</div>
+        <div class="divider"></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Psicoterapia individual</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Primeira conversa sem compromisso</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Acompanhamento contínuo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Sigilo e ética profissional</li>
+        </ul>
+        <p class="pfoot">Consultório próprio no Jardim Europa, em Goiânia/GO.</p>
+      </div>
+      <div class="chip chip-a">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="5.5"/><path d="M9.5 14.5L8 21l4-2.2L16 21l-1.5-6.5"/></svg>
+        <span>CRP 09/2064<small>Registro profissional ativo</small></span>
+      </div>
+      <div class="chip chip-b">
+        <span class="big">51</span>
+        <span>avaliações verificadas<small>no Doctoralia</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="para-quem">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Para quem é</span>
+      <h2>Quando por fora está tudo bem, mas <em>por dentro</em> não</h2>
+      <p>Você não precisa estar em crise para procurar terapia. Estes são alguns dos motivos que trazem as pessoas até o consultório:</p>
+    </div>
+    <div class="dor-grid">
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+        <h3>A mente que não desliga</h3>
+        <p>Pensamentos que voltam o tempo todo, preocupação constante e um cansaço que o descanso não resolve.</p>
+      </article>
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="12" rx="2"/><path d="M9 8V6.5A2.5 2.5 0 0 1 11.5 4h1A2.5 2.5 0 0 1 15 6.5V8M3.5 13.5h17"/></svg>
+        <h3>Sobrecarga do dia a dia</h3>
+        <p>Trabalho, família e cobranças se acumulando, até o corpo e o humor começarem a dar sinais de que algo precisa mudar.</p>
+      </article>
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S4 15.4 4 9.9A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.9c0 5.5-8 10.6-8 10.6z"/></svg>
+        <h3>Dificuldade em pedir ajuda</h3>
+        <p>Muita gente adia o cuidado por achar que precisa dar conta de tudo sozinha. Pedir ajuda também é uma forma de cuidado.</p>
+      </article>
+      <article class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c0-3.5-2.8-5.5-6.5-5.5 0 3.8 2.3 6 6.5 5.5z"/><path d="M12 10.5c.3-3.3 2.6-5 6-5-.3 3.6-2.3 5.4-6 5z"/></svg>
+        <h3>Vontade de se conhecer melhor</h3>
+        <p>A terapia também é um espaço de autoconhecimento, para entender suas escolhas, seus limites e o que você quer daqui para frente.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="frentes" id="frentes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Frentes de atendimento</span>
+      <h2>Como a Dra. Glaucia pode te <em>acompanhar</em></h2>
+      <p>Um cuidado contínuo e próximo, pensado para a sua realidade e para o seu momento de vida.</p>
+    </div>
+    <div class="frente-row">
+      <span class="num">01</span>
+      <h3>Psicoterapia individual</h3>
+      <p>Sessões presenciais de escuta e cuidado, construídas a partir da sua história, no seu ritmo e com sigilo profissional.</p>
+    </div>
+    <div class="frente-row">
+      <span class="num">02</span>
+      <h3>Primeira conversa</h3>
+      <p>Um primeiro encontro para conhecer o consultório, entender como funciona a terapia e tirar as suas dúvidas, sem compromisso de continuar.</p>
+    </div>
+    <div class="frente-row">
+      <span class="num">03</span>
+      <h3>Acompanhamento contínuo</h3>
+      <p>Encontros regulares para dar continuidade ao processo, com constância, vínculo e um espaço que é só seu.</p>
+    </div>
+    <div class="frente-row">
+      <span class="num">04</span>
+      <h3>Atendimento presencial no Jardim Europa</h3>
+      <p>Consultório próprio em Goiânia, preparado para receber você com conforto, privacidade e tranquilidade.</p>
+    </div>
+    <div class="frente-row">
+      <span class="num">05</span>
+      <h3>Atendimento particular, sem convênio</h3>
+      <p>O atendimento é exclusivamente particular. A agenda é organizada diretamente com a Dra. Glaucia, pelo WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="prova">
+  <div class="wrap prova-in">
+    <div class="big-num">51</div>
+    <div>
+      <h2>avaliações <em>verificadas</em> no Doctoralia</h2>
+      <p>São avaliações reais de pacientes, publicadas e verificadas no perfil público da Dra. Glaucia Ribeiro no Doctoralia. Uma forma transparente de conhecer a experiência de quem já foi atendido por ela.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo">
+      <div class="arch-photo">
+        <img src="foto-glaucia.jpg" alt="Dra. Glaucia Ribeiro, psicóloga em Goiânia" width="780" height="975">
+      </div>
+      <div class="sobre-panel">
+        <div class="sp-item"><small>Registro profissional</small><span>CRP 09/2064</span></div>
+        <div class="sp-item"><small>Atendimento</small><span>Presencial e particular</span></div>
+        <div class="sp-item"><small>Onde</small><span>Jardim Europa · Goiânia/GO</span></div>
+      </div>
+      <div class="chip chip-c">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>Atendimento particular<small>sem convênio</small></span>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow dark">Sobre</span>
+      <h2>Prazer, eu sou a Dra. <em>Glaucia Ribeiro</em></h2>
+      <p>Sou psicóloga, com registro no <b>CRP 09/2064</b>, e atendo em <b>consultório próprio no Jardim Europa, em Goiânia</b>.</p>
+      <p>O meu trabalho é oferecer um espaço de escuta de verdade: sem pressa, sem julgamentos e com sigilo absoluto. Cada pessoa chega com uma história, e é a partir dela que o processo acontece, sempre no seu tempo.</p>
+      <p>O atendimento é <b>presencial e exclusivamente particular</b>. A agenda é organizada diretamente comigo, pelo WhatsApp, para que você tire as suas dúvidas e marque a primeira conversa com tranquilidade.</p>
+      <figure class="office-card">
+        <img src="consultorio.jpg" alt="Sala de atendimento do consultório da Dra. Glaucia Ribeiro" width="504" height="620" loading="lazy">
+        <figcaption>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4.3a6.5 6.5 0 0 1 6.5 6.5C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.4"/></svg>
+          O consultório no Jardim Europa, em Goiânia: um espaço pensado para o seu acolhimento.
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Diferenciais</span>
+      <h2>Um cuidado <em>próximo</em>, do primeiro contato em diante</h2>
+    </div>
+    <div class="dif-grid">
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5.5A1.5 1.5 0 0 1 6.5 4h7A1.5 1.5 0 0 1 15 5.5V21"/><path d="M15 10h3.5A1.5 1.5 0 0 1 20 11.5V21"/><path d="M3 21h18"/><path d="M8.5 8h3M8.5 12h3M8.5 16h3"/></svg>
+        <h3>Consultório próprio</h3>
+        <p>Espaço fixo e acolhedor no Jardim Europa, preparado com carinho para o seu atendimento.</p>
+      </article>
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.7"/><path d="M5 20.2c1.2-3.2 3.9-4.7 7-4.7s5.8 1.5 7 4.7"/></svg>
+        <h3>Atendimento direto com ela</h3>
+        <p>Do primeiro contato ao acompanhamento, você fala sempre com a própria Dra. Glaucia.</p>
+      </article>
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/></svg>
+        <h3>Agenda pelo WhatsApp</h3>
+        <p>Marcação simples e rápida, sem intermediários, sem formulários complicados e sem espera em filas de atendimento.</p>
+      </article>
+      <article class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>Sigilo e ética</h3>
+        <p>Tudo o que é conversado nas sessões fica entre você e a psicóloga, como determina o código de ética da profissão.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="passos" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Como funciona</span>
+      <h2>Começar é mais <em>simples</em> do que parece</h2>
+      <p>Três passos para você dar o primeiro passo no seu cuidado:</p>
+    </div>
+    <div class="passos-grid">
+      <article class="passo">
+        <div class="pnum">1</div>
+        <h3>Você chama no WhatsApp</h3>
+        <p>Envie uma mensagem e conte, com as suas palavras, o que você procura. Você fala direto com a Dra. Glaucia.</p>
+      </article>
+      <article class="passo">
+        <div class="pnum">2</div>
+        <h3>Primeira conversa</h3>
+        <p>Um encontro para conhecer o consultório, tirar dúvidas e entender se a terapia faz sentido para você neste momento.</p>
+      </article>
+      <article class="passo">
+        <div class="pnum">3</div>
+        <h3>Acompanhamento contínuo</h3>
+        <p>Se fizer sentido para você, seguimos com encontros regulares, no seu ritmo e com constância.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow dark">Dúvidas frequentes</span>
+      <h2>Perguntas de quem está <em>começando</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como é a primeira conversa?<span class="fx">+</span></button>
+        <div class="faq-a"><p>É um encontro de apresentação: você conhece o consultório, conta o que te traz e tira dúvidas sobre como funciona a psicoterapia. Não há compromisso de continuar; a decisão é sua, no seu tempo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Como faço para agendar?<span class="fx">+</span></button>
+        <div class="faq-a"><p>Pelo WhatsApp, nos botões aqui da página. Você fala direto com a Dra. Glaucia, combina o melhor horário disponível e recebe o endereço completo do consultório.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Você atende por convênio?<span class="fx">+</span></button>
+        <div class="faq-a"><p>Não. O atendimento é somente particular. Assim, o cuidado com o seu processo fica livre das limitações e das burocracias dos planos de saúde.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Onde fica o consultório?<span class="fx">+</span></button>
+        <div class="faq-a"><p>No Jardim Europa, em Goiânia/GO. O endereço completo é enviado no momento do agendamento, para a sua comodidade e segurança.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">O que eu falar nas sessões é sigiloso?<span class="fx">+</span></button>
+        <div class="faq-a"><p>Sim. O sigilo é um dever ético da psicologia: tudo o que é dito nas sessões é confidencial e protegido pelo código de ética profissional.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos <em>conversar</em>?</h2>
+      <p class="c-lead">Envie uma mensagem pelo formulário ou chame direto no WhatsApp. A Dra. Glaucia responde pessoalmente e combina com você a primeira conversa.</p>
+      <div class="c-info">
+        <div class="ci">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          <div><small>WhatsApp</small><span>(62) 98121-3200</span></div>
+        </div>
+        <div class="ci">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4.3a6.5 6.5 0 0 1 6.5 6.5C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.4"/></svg>
+          <div><small>Consultório</small><span>Jardim Europa · Goiânia/GO</span></div>
+        </div>
+        <div class="ci">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17.1" cy="6.9" r=".4" fill="currentColor"/></svg>
+          <div><small>Instagram</small><span>@psiglauciaribeiro</span></div>
+        </div>
+        <div class="ci">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="5.5"/><path d="M9.5 14.5L8 21l4-2.2L16 21l-1.5-6.5"/></svg>
+          <div><small>Registro profissional</small><span>CRP 09/2064</span></div>
+        </div>
+      </div>
+    </div>
+    <form id="waForm" novalidate>
+      <h3>Envie a sua mensagem</h3>
+      <p class="fsub">Preencha e envie: a mensagem chega pronta no WhatsApp da Dra. Glaucia.</p>
+      <div class="field">
+        <label for="f-nome">Nome</label>
+        <input id="f-nome" name="nome" type="text" placeholder="O seu nome" required>
+      </div>
+      <div class="field">
+        <label for="f-tel">Telefone / WhatsApp</label>
+        <input id="f-tel" name="telefone" type="tel" placeholder="(62) 90000-0000">
+      </div>
+      <div class="field">
+        <label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto">
+          <option>Primeira conversa</option>
+          <option>Psicoterapia individual</option>
+          <option>Acompanhamento contínuo</option>
+          <option>Atendimento presencial no Jardim Europa</option>
+          <option>Atendimento particular, sem convênio</option>
+          <option>Outro assunto</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">Mensagem</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte, com as suas palavras, o que você procura."></textarea>
+      </div>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fname">Dra. Glaucia Ribeiro</div>
+    <div class="fline">Psicóloga · CRP 09/2064</div>
+    <div class="fline">Jardim Europa · Goiânia/GO · Atendimento presencial e particular</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5562981213200?text=Ol%C3%A1%2C%20Dra.%20Glaucia.%20Quero%20saber%20mais%20sobre%20a%20primeira%20conversa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
+
+<script>
+(function(){
+  var header=document.getElementById('header');
+  window.addEventListener('scroll',function(){header.classList.toggle('scrolled',window.scrollY>10);},{passive:true});
+  var burger=document.getElementById('burger'),menu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null;o.querySelector('.faq-q').setAttribute('aria-expanded','false');});
+      if(!isOpen){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px';q.setAttribute('aria-expanded','true');}
+    });
+  });
+  document.getElementById('waForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=document.getElementById('f-nome').value.trim();
+    var tel=document.getElementById('f-tel').value.trim();
+    var assunto=document.getElementById('f-assunto').value;
+    var msg=document.getElementById('f-msg').value.trim();
+    var lines=['Olá, Dra. Glaucia. Meu nome é '+(nome||'...')+'.'];
+    if(tel)lines.push('Telefone: '+tel);
+    lines.push('Assunto: '+assunto);
+    if(msg)lines.push('Mensagem: '+msg);
+    var url='https://wa.me/5562981213200?text='+encodeURIComponent(lines.join('\n'));
+    window.open(url,'_blank');
+  });
+})();
+</script>
+</body>
+</html>
